@@ -1,5 +1,14 @@
 # The Red Herrings
 
+## Table of Contents
+
+- [About](#about)
+- [Members](#members)
+- [Contact](#contact)
+- [Learning Goals](#learning-goals)
+- [Tools We Use](#tools-we-use)
+- [Meeting Schedule](#meeting-schedule)
+
 ## About
 
 We are Grade 9 STEM students interested in scientific research and technology.
