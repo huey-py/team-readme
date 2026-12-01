@@ -2,6 +2,8 @@
 
 ## About
 
+We are Grade 9 STEM students interested in scientific research and technology.
+
 This repository is for our branching and merge conflict activity.
 We are Computer Science students from Section Potassium under the instruction of Sir Kyle Enorio.
 
