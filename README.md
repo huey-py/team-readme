@@ -20,6 +20,15 @@ We are Computer Science students from Section Potassium under the instruction of
 - Visual Studio Code
 - Google Docs
 
+## Meeting Schedule
+
+
+| Day | Time |
+|---|---|
+| Monday | 5:00 PM |
+| Wednesday | 5:00 PM |
+| Friday | 1:00 PM |
+
 ## Contact
 
 Ask us questions through the Issues tab.
