@@ -14,6 +14,14 @@ We are Computer Science students from Section Potassium under the instruction of
 | Student A | Researcher | [huey-py](https://github.com/huey-py) |
 | Student B | Researcher | [chaspherpascua](https://github.com/chaspherpascua) |
 
+## Meeting Schedule
+
+
+| Day | Time |
+|---|---|
+| Monday | 5:00 PM |
+| Wednesday | 5:00 PM |
+| Friday | 1:00 PM |
 
 ## Contact
 
