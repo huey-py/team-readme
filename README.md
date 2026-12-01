@@ -14,6 +14,11 @@ We are Computer Science students from Section Potassium under the instruction of
 | Student A | Researcher | [huey-py](https://github.com/huey-py) |
 | Student B | Researcher | [chaspherpascua](https://github.com/chaspherpascua) |
 
+## Tools We Use
+
+- GitHub
+- Visual Studio Code
+- Google Docs
 
 ## Contact
 
